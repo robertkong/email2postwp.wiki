@@ -1,4 +1,6 @@
-[comment]: # email2postwp
+<!-- email2postwp -->
+
+# email2postwp
 
 This is a simple module that retrieves new emails from an IMAP server and creates posts to a WordPress site.
 
